@@ -1,0 +1,755 @@
+[
+  {
+    "title": "A pufferfish stands out in the school of fish",
+    "artist": "Spacepicel Creative",
+    "year": 2025,
+    "description": "A group of orange fish swimming together, with one yellow fish standing out.",
+    "image": "https://plus.unsplash.com/premium_vector-1753329402269-eef6929b85ec?q=80&w=1287&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D",
+    "subject": {
+      "subject_level0": ["Animate"],
+      "subject_level1": ["Animate > Animals"],
+      "subject_level2": ["Animate > Animals > Aquatic animals"]
+    },
+    "artistic_medium": {
+      "medium_level0": ["Artwork type"],
+      "medium_level1": ["Artwork type > Digital art"],
+      "medium_level2": [
+        "Artwork type > Digital art > Vector",
+        "Artwork type > Color mode > Color"
+      ]
+    },
+    "style": {
+      "style_level0": ["Representation"],
+      "style_level1": ["Representation > Cartoon"],
+      "style_level2": ["Representation > Cartoon > Flat-color"]
+    }
+  },
+  {
+    "title": "A burnt match among others",
+    "artist": "Chloé",
+    "year": 2025,
+    "description": "Three matchsticks, one burned down to black, set against a pink background.",
+    "image": "https://plus.unsplash.com/premium_vector-1753273912133-78195bea827b?q=80&w=2242&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D",
+    "subject": {
+      "subject_level0": ["Inanimate"],
+      "subject_level1": ["Inanimate > Objects"],
+      "subject_level2": ["Inanimate > Objects > Tools"]
+    },
+    "artistic_medium": {
+      "medium_level0": ["Artwork type"],
+      "medium_level1": ["Artwork type > Digital art"],
+      "medium_level2": [
+        "Artwork type > Digital art > Vector",
+        "Artwork type > Color mode > Color"
+      ]
+    },
+    "style": {
+      "style_level0": ["Abstraction"],
+      "style_level1": ["Abstraction > Minimalist"],
+      "style_level2": ["Abstraction > Minimalist > Monochrome"]
+    }
+  },
+  {
+    "title": "A vase holds flowers, some fresh, some wilted",
+    "artist": "Summerizze",
+    "year": 2025,
+    "description": "A striped vase with flowers drooping, symbolizing impermanence.",
+    "image": "https://plus.unsplash.com/premium_vector-1753335348248-06b9faddc9d0?q=80&w=1364&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D",
+    "subject": {
+      "subject_level0": ["Animate"],
+      "subject_level1": ["Animate > Plants"],
+      "subject_level2": ["Animate > Plants > Flowers"]
+    },
+    "artistic_medium": {
+      "medium_level0": ["Artwork type"],
+      "medium_level1": ["Artwork type > Digital art"],
+      "medium_level2": [
+        "Artwork type > Digital art > Mixed-media",
+        "Artwork type > Color mode > Color"
+      ]
+    },
+    "style": {
+      "style_level0": ["Representation"],
+      "style_level1": ["Representation > Cartoon"],
+      "style_level2": ["Representation > Cartoon > Flat-color"]
+    }
+  },
+  {
+    "title": "A bunny and several cats on a blue background",
+    "artist": "Denisse Díaz",
+    "year": 2025,
+    "description": "Six cats (and one rabbit!) sit together on a dark background.",
+    "image": "https://plus.unsplash.com/premium_vector-1753197299224-67fba3f561e9?q=80&w=1480&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D",
+    "subject": {
+      "subject_level0": ["Animate"],
+      "subject_level1": ["Animate > Animals"],
+      "subject_level2": ["Animate > Animals > Terrestrial animals"]
+    },
+    "artistic_medium": {
+      "medium_level0": ["Artwork type"],
+      "medium_level1": ["Artwork type > Digital art"],
+      "medium_level2": [
+        "Artwork type > Digital art > Vector",
+        "Artwork type > Color mode > Color"
+      ]
+    },
+    "style": {
+      "style_level0": ["Representation"],
+      "style_level1": ["Representation > Cartoon"],
+      "style_level2": ["Representation > Cartoon > Shaded"]
+    }
+  },
+  {
+    "title": "A duck-shaped float among inflatable rings",
+    "artist": "Summerizze",
+    "year": 2025,
+    "description": "Beach balls and a float arranged in a repeating geometric pattern.",
+    "image": "https://plus.unsplash.com/premium_vector-1753337782363-54dcfbadb5ce?q=80&w=1325&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D",
+    "subject": {
+      "subject_level0": ["Inanimate"],
+      "subject_level1": ["Inanimate > Objects"],
+      "subject_level2": ["Inanimate > Objects > Furniture"]
+    },
+    "artistic_medium": {
+      "medium_level0": ["Artwork type"],
+      "medium_level1": ["Artwork type > Digital art"],
+      "medium_level2": [
+        "Artwork type > Digital art > Vector",
+        "Artwork type > Color mode > Color"
+      ]
+    },
+    "style": {
+      "style_level0": ["Representation"],
+      "style_level1": ["Representation > Cartoon"],
+      "style_level2": ["Representation > Cartoon > Flat-color"]
+    }
+  },
+  {
+    "title": "A collection of simple cartoon faces",
+    "artist": "Alona Savchuk",
+    "year": 2025,
+    "description": "A grid of simple black-and-white faces expressing different moods.",
+    "image": "https://plus.unsplash.com/premium_vector-1753464286947-17d204db2521?q=80&w=1480&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D",
+    "subject": {
+      "subject_level0": ["Animate"],
+      "subject_level1": ["Animate > Human"],
+      "subject_level2": ["Animate > Human > Group"]
+    },
+    "artistic_medium": {
+      "medium_level0": ["Artwork type"],
+      "medium_level1": ["Artwork type > Digital art"],
+      "medium_level2": [
+        "Artwork type > Digital art > Pixel",
+        "Artwork type > Color mode > Black & White"
+      ]
+    },
+    "style": {
+      "style_level0": ["Abstraction"],
+      "style_level1": ["Abstraction > Minimalist"],
+      "style_level2": ["Abstraction > Minimalist > Monochrome"]
+    }
+  },
+  {
+    "title": "Girl reads book, seemingly oblivious to surrounding figures",
+    "artist": "Veii Rehanne",
+    "year": 2025,
+    "description": "A girl reading with headphones, surrounded by faded silhouettes.",
+    "image": "https://plus.unsplash.com/premium_vector-1753349271071-f8eb8cb8605a?q=80&w=1334&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D",
+    "subject": {
+      "subject_level0": ["Animate"],
+      "subject_level1": ["Animate > Human"],
+      "subject_level2": ["Animate > Human > Individual"]
+    },
+    "artistic_medium": {
+      "medium_level0": ["Artwork type"],
+      "medium_level1": ["Artwork type > Digital art"],
+      "medium_level2": [
+        "Artwork type > Digital art > Vector",
+        "Artwork type > Color mode > Color"
+      ]
+    },
+    "style": {
+      "style_level0": ["Representation"],
+      "style_level1": ["Representation > Cartoon"],
+      "style_level2": ["Representation > Cartoon > Shaded"]
+    }
+  },
+  {
+    "title": "A single dark clothespin stands out",
+    "artist": "Chloé",
+    "year": 2025,
+    "description": "Wooden clothespins clipped on a line against a pink background.",
+    "image": "https://plus.unsplash.com/premium_vector-1753273911881-06a9aea9346a?q=80&w=1421&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D",
+    "subject": {
+      "subject_level0": ["Inanimate"],
+      "subject_level1": ["Inanimate > Objects"],
+      "subject_level2": ["Inanimate > Objects > Tools"]
+    },
+    "artistic_medium": {
+      "medium_level0": ["Artwork type"],
+      "medium_level1": ["Artwork type > Digital art"],
+      "medium_level2": [
+        "Artwork type > Digital art > Vector",
+        "Artwork type > Color mode > Color"
+      ]
+    },
+    "style": {
+      "style_level0": ["Representation"],
+      "style_level1": ["Representation > Cartoon"],
+      "style_level2": ["Representation > Cartoon > Flat-color"]
+    }
+  },
+  {
+    "title": "Stars showing their legs",
+    "artist": "Beatriz Camaleão",
+    "year": 2025,
+    "description": "Three star figures with legs walking across a pink background.",
+    "image": "https://plus.unsplash.com/premium_vector-1753440370787-ada807d26afd?q=80&w=1412&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D",
+    "subject": {
+      "subject_level0": ["Animate"],
+      "subject_level1": ["Animate > Human"],
+      "subject_level2": ["Animate > Human > Group"]
+    },
+    "artistic_medium": {
+      "medium_level0": ["Artwork type"],
+      "medium_level1": ["Artwork type > Digital art"],
+      "medium_level2": [
+        "Artwork type > Digital art > Vector",
+        "Artwork type > Color mode > Color"
+      ]
+    },
+    "style": {
+      "style_level0": ["Abstraction"],
+      "style_level1": ["Abstraction > Expressive"],
+      "style_level2": ["Abstraction > Expressive > Abstract"]
+    }
+  },
+  {
+    "title": "A diverse group of smiling people",
+    "artist": "David Palma",
+    "year": 2025,
+    "description": "A diverse group of people, wearing colorful clothes, standing together.",
+    "image": "https://plus.unsplash.com/premium_vector-1753283462269-bf8156255905?q=80&w=1440&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D",
+    "subject": {
+      "subject_level0": ["Animate"],
+      "subject_level1": ["Animate > Human"],
+      "subject_level2": ["Animate > Human > Group"]
+    },
+    "artistic_medium": {
+      "medium_level0": ["Artwork type"],
+      "medium_level1": ["Artwork type > Digital art"],
+      "medium_level2": [
+        "Artwork type > Digital art > Vector",
+        "Artwork type > Color mode > Color"
+      ]
+    },
+    "style": {
+      "style_level0": ["Representation"],
+      "style_level1": ["Representation > Cartoon"],
+      "style_level2": ["Representation > Cartoon > Flat-color"]
+    }
+  },
+  {
+    "title": "Swans swim in water, with one black among them",
+    "artist": "Denisse Díaz",
+    "year": 2025,
+    "description": "A black swan and white swans floating in a blue lake with lily pads.",
+    "image": "https://plus.unsplash.com/premium_vector-1753197299092-d9628b844580?q=80&w=1335&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D",
+    "subject": {
+      "subject_level0": ["Animate"],
+      "subject_level1": ["Animate > Animals"],
+      "subject_level2": ["Animate > Animals > Aquatic animals"]
+    },
+    "artistic_medium": {
+      "medium_level0": ["Artwork type"],
+      "medium_level1": ["Artwork type > Digital art"],
+      "medium_level2": [
+        "Artwork type > Digital art > Mixed-media",
+        "Artwork type > Color mode > Color"
+      ]
+    },
+    "style": {
+      "style_level0": ["Representation"],
+      "style_level1": ["Representation > Cartoon"],
+      "style_level2": ["Representation > Cartoon > Flat-color"]
+    }
+  },
+  {
+    "title": "A man stands out in a crowd",
+    "artist": "Mohammad Bazar",
+    "year": 2025,
+    "description": "Two figures standing apart, heads bowed, in muted blue/gray tones.",
+    "image": "https://plus.unsplash.com/premium_vector-1752855044696-a35beeaad6ca1?q=80&w=1357&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D",
+    "subject": {
+      "subject_level0": ["Animate"],
+      "subject_level1": ["Animate > Human"],
+      "subject_level2": ["Animate > Human > Group"]
+    },
+    "artistic_medium": {
+      "medium_level0": ["Artwork type"],
+      "medium_level1": ["Artwork type > Digital art"],
+      "medium_level2": [
+        "Artwork type > Digital art > Vector",
+        "Artwork type > Color mode > Color"
+      ]
+    },
+    "style": {
+      "style_level0": ["Representation"],
+      "style_level1": ["Representation > Realistic"],
+      "style_level2": ["Representation > Realistic > Naturalistic"]
+    }
+  },
+  {
+    "title": "Delivery person navigates traffic on a scooter",
+    "artist": "Tri Wiranto",
+    "year": 2025,
+    "description": "A man rides a red scooter through a sea of identical gray cars.",
+    "image": "https://plus.unsplash.com/premium_vector-1752968083160-4370ba7d9545?q=80&w=1412&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D",
+    "subject": {
+      "subject_level0": ["Inanimate"],
+      "subject_level1": ["Inanimate > Landscapes"],
+      "subject_level2": ["Inanimate > Landscapes > Urban"]
+    },
+    "artistic_medium": {
+      "medium_level0": ["Artwork type"],
+      "medium_level1": ["Artwork type > Digital art"],
+      "medium_level2": [
+        "Artwork type > Digital art > Vector",
+        "Artwork type > Color mode > Color"
+      ]
+    },
+    "style": {
+      "style_level0": ["Representation"],
+      "style_level1": ["Representation > Cartoon"],
+      "style_level2": ["Representation > Cartoon > Flat-color"]
+    }
+  },
+  {
+    "title": "Missing puzzle piece against pink background",
+    "artist": "Puzzle Creative",
+    "year": 2025,
+    "description": "A pink puzzle with a single missing blue piece.",
+    "image": "https://plus.unsplash.com/premium_vector-1753081829677-0d6ad4aa0d64?q=80&w=1406&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D",
+    "subject": {
+      "subject_level0": ["Inanimate"],
+      "subject_level1": ["Inanimate > Objects"],
+      "subject_level2": ["Inanimate > Objects > Tools"]
+    },
+    "artistic_medium": {
+      "medium_level0": ["Artwork type"],
+      "medium_level1": ["Artwork type > Digital art"],
+      "medium_level2": [
+        "Artwork type > Digital art > Vector",
+        "Artwork type > Color mode > Color"
+      ]
+    },
+    "style": {
+      "style_level0": ["Abstraction"],
+      "style_level1": ["Abstraction > Minimalist"],
+      "style_level2": ["Abstraction > Minimalist > Line-art"]
+    }
+  },
+  {
+    "title": "Birds on wires with a single flying, red one",
+    "artist": "Beatriz Camaleao",
+    "year": 2025,
+    "description": "Birds perched on telephone wires with one red bird flying away.",
+    "image": "https://plus.unsplash.com/premium_vector-1753440371039-45f6f5189c01?q=80&w=1315&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D",
+    "subject": {
+      "subject_level0": ["Animate"],
+      "subject_level1": ["Animate > Animals"],
+      "subject_level2": ["Animate > Animals > Terrestrial animals"]
+    },
+    "artistic_medium": {
+      "medium_level0": ["Artwork type"],
+      "medium_level1": ["Artwork type > Digital art"],
+      "medium_level2": [
+        "Artwork type > Digital art > Mixed-media",
+        "Artwork type > Color mode > Color"
+      ]
+    },
+    "style": {
+      "style_level0": ["Abstraction"],
+      "style_level1": ["Abstraction > Minimalist"],
+      "style_level2": ["Abstraction > Minimalist > Line-art"]
+    }
+  },
+  {
+    "title": "Red seat and a man",
+    "artist": "Bekeen",
+    "year": 2025,
+    "description": "A person sitting on a red seat.",
+    "image": "https://plus.unsplash.com/premium_vector-1752812759956-ed2bd0050094?q=80&w=1335&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D",
+    "subject": {
+      "subject_level0": ["Animate"],
+      "subject_level1": ["Animate > Human"],
+      "subject_level2": ["Animate > Human > Individual"]
+    },
+    "artistic_medium": {
+      "medium_level0": ["Artwork type"],
+      "medium_level1": ["Artwork type > Digital art"],
+      "medium_level2": [
+        "Artwork type > Digital art > Vector",
+        "Artwork type > Color mode > Color"
+      ]
+    },
+    "style": {
+      "style_level0": ["Representation"],
+      "style_level1": ["Representation > Cartoon"],
+      "style_level2": ["Representation > Cartoon > Shaded"]
+    }
+  },
+  {
+    "title": "Standing Out",
+    "artist": "Alona Savchuk",
+    "year": 2025,
+    "description": "One person standing out in a black and white crowd.",
+    "image": "https://plus.unsplash.com/premium_vector-1753461894504-cc608643e35c?q=80&w=1374&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D",
+    "subject": {
+      "subject_level0": ["Animate"],
+      "subject_level1": ["Animate > Human"],
+      "subject_level2": ["Animate > Human > Group"]
+    },
+    "artistic_medium": {
+      "medium_level0": ["Artwork type"],
+      "medium_level1": ["Artwork type > Digital art"],
+      "medium_level2": [
+        "Artwork type > Digital art > Vector",
+        "Artwork type > Color mode > Black & White"
+      ]
+    },
+    "style": {
+      "style_level0": ["Representation"],
+      "style_level1": ["Representation > Cartoon"],
+      "style_level2": ["Representation > Cartoon > Flat-color"]
+    }
+  },
+  {
+    "title": "Urban Surprise",
+    "artist": "Puzzle Creative",
+    "year": 2025,
+    "description": "A gift-wrapped box stands out among blue city buildings.",
+    "image": "https://plus.unsplash.com/premium_vector-1753423676618-7bd496f3bad2?q=80&w=1384&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D",
+    "subject": {
+      "subject_level0": ["Inanimate"],
+      "subject_level1": ["Inanimate > Landscapes"],
+      "subject_level2": ["Inanimate > Landscapes > Urban"]
+    },
+    "artistic_medium": {
+      "medium_level0": ["Artwork type"],
+      "medium_level1": ["Artwork type > Digital art"],
+      "medium_level2": [
+        "Artwork type > Digital art > Vector",
+        "Artwork type > Color mode > Color"
+      ]
+    },
+    "style": {
+      "style_level0": ["Representation"],
+      "style_level1": ["Representation > Cartoon"],
+      "style_level2": ["Representation > Cartoon > Shaded"]
+    }
+  },
+  {
+    "title": "A Different Path",
+    "artist": "Veii Rehanne Martinez",
+    "year": 2025,
+    "description": "A woman in red walks away from a blue-toned crowd.",
+    "image": "https://plus.unsplash.com/premium_vector-1753349483950-70acb2db3305?q=80&w=774&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D",
+    "subject": {
+      "subject_level0": ["Animate"],
+      "subject_level1": ["Animate > Human"],
+      "subject_level2": [
+        "Animate > Human > Individual",
+        "Animate > Human > Group"
+      ]
+    },
+    "artistic_medium": {
+      "medium_level0": ["Artwork type"],
+      "medium_level1": ["Artwork type > Digital art"],
+      "medium_level2": [
+        "Artwork type > Digital art > Mixed-media",
+        "Artwork type > Color mode > Color"
+      ]
+    },
+    "style": {
+      "style_level0": ["Abstraction"],
+      "style_level1": ["Abstraction > Expressive"],
+      "style_level2": ["Abstraction > Expressive > Pattern / Texture"]
+    }
+  },
+  {
+    "title": "Ducks in a Row",
+    "artist": "barsrsind",
+    "year": 2025,
+    "description": "Ducks are floating on a pond.",
+    "image": "https://plus.unsplash.com/premium_vector-1752265856320-88d96b15458a?q=80&w=725&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D",
+    "subject": {
+      "subject_level0": ["Animate"],
+      "subject_level1": ["Animate > Animals"],
+      "subject_level2": ["Animate > Animals > Aquatic animals"]
+    },
+    "artistic_medium": {
+      "medium_level0": ["Artwork type"],
+      "medium_level1": ["Artwork type > Digital art"],
+      "medium_level2": [
+        "Artwork type > Digital art > Vector",
+        "Artwork type > Color mode > Color"
+      ]
+    },
+    "style": {
+      "style_level0": ["Representation"],
+      "style_level1": ["Representation > Cartoon"],
+      "style_level2": ["Representation > Cartoon > Flat-color"]
+    }
+  },
+  {
+    "title": "A Lit Candle Stands Out Amidst the Unlit Ones",
+    "artist": "Puzzle Creative",
+    "year": 2025,
+    "description": "A Lit Candle Stands Out Amidst the Unlit Ones",
+    "image": "https://plus.unsplash.com/premium_vector-1753189679271-2ab8034fdb5a?q=80&w=2212&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D",
+    "subject": {
+      "subject_level0": ["Inanimate"],
+      "subject_level1": ["Inanimate > Objects"],
+      "subject_level2": ["Inanimate > Objects > Tools"]
+    },
+    "artistic_medium": {
+      "medium_level0": ["Artwork type"],
+      "medium_level1": ["Artwork type > Digital art"],
+      "medium_level2": [
+        "Artwork type > Digital art > Vector",
+        "Artwork type > Color mode > Color"
+      ]
+    },
+    "style": {
+      "style_level0": ["Representation"],
+      "style_level1": ["Representation > Cartoon"],
+      "style_level2": ["Representation > Cartoon > Shaded"]
+    }
+  },
+  {
+    "title": "Creative Difference",
+    "artist": "Chloé",
+    "year": 2025,
+    "description": "A single red pencil stands among several blue pencils.",
+    "image": "https://plus.unsplash.com/premium_vector-1753273911823-1e73773fa3ba?q=80&w=2242&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D",
+    "subject": {
+      "subject_level0": ["Inanimate"],
+      "subject_level1": ["Inanimate > Objects"],
+      "subject_level2": ["Inanimate > Objects > Tools"]
+    },
+    "artistic_medium": {
+      "medium_level0": ["Artwork type"],
+      "medium_level1": ["Artwork type > Digital art"],
+      "medium_level2": [
+        "Artwork type > Digital art > Vector",
+        "Artwork type > Color mode > Color"
+      ]
+    },
+    "style": {
+      "style_level0": ["Representation"],
+      "style_level1": ["Representation > Cartoon"],
+      "style_level2": ["Representation > Cartoon > Shaded"]
+    }
+  },
+  {
+    "title": "A dog and cats",
+    "artist": "Risky Ming",
+    "year": 2025,
+    "description": "A dog surrounded by cats.",
+    "image": "https://plus.unsplash.com/premium_vector-1753440891147-1af67c280083?q=80&w=2302&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D",
+    "subject": {
+      "subject_level0": ["Animate"],
+      "subject_level1": ["Animate > Animals"],
+      "subject_level2": ["Animate > Animals > Terrestrial animals"]
+    },
+    "artistic_medium": {
+      "medium_level0": ["Artwork type"],
+      "medium_level1": ["Artwork type > Digital art"],
+      "medium_level2": [
+        "Artwork type > Digital art > Vector",
+        "Artwork type > Color mode > Color"
+      ]
+    },
+    "style": {
+      "style_level0": ["Abstraction"],
+      "style_level1": ["Abstraction > Minimalist"],
+      "style_level2": ["Abstraction > Minimalist > Line-art"]
+    }
+  },
+  {
+    "title": "Matches in a box of butterfly",
+    "artist": "Beatriz Camaleão",
+    "year": 2025,
+    "description": "An open matchbox with a butterfly on it is filled with matches.",
+    "image": "https://plus.unsplash.com/premium_vector-1753440370814-57f611150961?q=80&w=1315&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D",
+    "subject": {
+      "subject_level0": ["Inanimate"],
+      "subject_level1": ["Inanimate > Objects"],
+      "subject_level2": ["Inanimate > Objects > Tools"]
+    },
+    "artistic_medium": {
+      "medium_level0": ["Artwork type"],
+      "medium_level1": ["Artwork type > Digital art"],
+      "medium_level2": [
+        "Artwork type > Digital art > Mixed-media",
+        "Artwork type > Color mode > Color"
+      ]
+    },
+    "style": {
+      "style_level0": ["Representation"],
+      "style_level1": ["Representation > Cartoon"],
+      "style_level2": ["Representation > Cartoon > Flat-color"]
+    }
+  },
+  {
+    "title": "Garden Pattern",
+    "artist": "Summerizze",
+    "year": 2025,
+    "description": "Tomatoes and an eggplant are drawn in a pattern on a pink background.",
+    "image": "https://plus.unsplash.com/premium_vector-1753328536601-3f4a06c14efd?q=80&w=2050&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D",
+    "subject": {
+      "subject_level0": ["Animate"],
+      "subject_level1": ["Animate > Plants"],
+      "subject_level2": ["Animate > Plants > Flowers"]
+    },
+    "artistic_medium": {
+      "medium_level0": ["Artwork type"],
+      "medium_level1": ["Artwork type > Digital art"],
+      "medium_level2": [
+        "Artwork type > Digital art > Mixed-media",
+        "Artwork type > Color mode > Color"
+      ]
+    },
+    "style": {
+      "style_level0": ["Abstraction"],
+      "style_level1": ["Abstraction > Expressive"],
+      "style_level2": ["Abstraction > Expressive > Pattern / Texture"]
+    }
+  },
+  {
+    "title": "Four friends",
+    "artist": "Denisse Díaz",
+    "year": 2025,
+    "description": "Four dogs are sitting side by side.",
+    "image": "https://plus.unsplash.com/premium_vector-1753197299079-81795577c10f?q=80&w=1760&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D",
+    "subject": {
+      "subject_level0": ["Animate"],
+      "subject_level1": ["Animate > Animals"],
+      "subject_level2": ["Animate > Animals > Terrestrial animals"]
+    },
+    "artistic_medium": {
+      "medium_level0": ["Artwork type"],
+      "medium_level1": ["Artwork type > Digital art"],
+      "medium_level2": [
+        "Artwork type > Digital art > Vector",
+        "Artwork type > Color mode > Color"
+      ]
+    },
+    "style": {
+      "style_level0": ["Representation"],
+      "style_level1": ["Representation > Cartoon"],
+      "style_level2": ["Representation > Cartoon > Flat-color"]
+    }
+  },
+  {
+    "title": "The Black Sheep",
+    "artist": "Beatriz Camaleão",
+    "year": 2025,
+    "description": "Several white sheep and one black sheep are on a green background.",
+    "image": "https://plus.unsplash.com/premium_vector-1753440370690-715625d347f5?q=80&w=1760&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D",
+    "subject": {
+      "subject_level0": ["Animate"],
+      "subject_level1": ["Animate > Animals"],
+      "subject_level2": ["Animate > Animals > Terrestrial animals"]
+    },
+    "artistic_medium": {
+      "medium_level0": ["Artwork type"],
+      "medium_level1": ["Artwork type > Digital art"],
+      "medium_level2": [
+        "Artwork type > Digital art > Vector",
+        "Artwork type > Color mode > Color"
+      ]
+    },
+    "style": {
+      "style_level0": ["Representation"],
+      "style_level1": ["Representation > Cartoon"],
+      "style_level2": ["Representation > Cartoon > Flat-color"]
+    }
+  },
+  {
+    "title": "The Race",
+    "artist": "Summerizze",
+    "year": 2025,
+    "description": "People are swimming in lanes against a blue background.",
+    "image": "https://plus.unsplash.com/premium_vector-1753340955406-e5a0006a02d7?q=80&w=2050&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D",
+    "subject": {
+      "subject_level0": ["Animate"],
+      "subject_level1": ["Animate > Human"],
+      "subject_level2": ["Animate > Human > Group"]
+    },
+    "artistic_medium": {
+      "medium_level0": ["Artwork type"],
+      "medium_level1": ["Artwork type > Digital art"],
+      "medium_level2": [
+        "Artwork type > Digital art > Vector",
+        "Artwork type > Color mode > Color"
+      ]
+    },
+    "style": {
+      "style_level0": ["Representation"],
+      "style_level1": ["Representation > Cartoon"],
+      "style_level2": ["Representation > Cartoon > Flat-color"]
+    }
+  },
+  {
+    "title": "Hands In",
+    "artist": "Summerizze",
+    "year": 2025,
+    "description": "Multiple hands are gathered together in the center.",
+    "image": "https://plus.unsplash.com/premium_vector-1753342730659-b7862306c5a4?q=80&w=2050&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D",
+    "subject": {
+      "subject_level0": ["Animate"],
+      "subject_level1": ["Animate > Human"],
+      "subject_level2": ["Animate > Human > Group"]
+    },
+    "artistic_medium": {
+      "medium_level0": ["Artwork type"],
+      "medium_level1": ["Artwork type > Digital art"],
+      "medium_level2": [
+        "Artwork type > Digital art > Mixed-media",
+        "Artwork type > Color mode > Color"
+      ]
+    },
+    "style": {
+      "style_level0": ["Representation"],
+      "style_level1": ["Representation > Cartoon"],
+      "style_level2": ["Representation > Cartoon > Flat-color"]
+    }
+  },
+  {
+    "title": "Paper Flight",
+    "artist": "manaa graphic",
+    "year": 2025,
+    "description": "Several paper airplanes are flying across an orange background.",
+    "image": "https://plus.unsplash.com/premium_vector-1753482611780-385b1bca46ad?q=80&w=2708&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D",
+    "subject": {
+      "subject_level0": ["Inanimate"],
+      "subject_level1": ["Inanimate > Objects"],
+      "subject_level2": ["Inanimate > Objects > Tools"]
+    },
+    "artistic_medium": {
+      "medium_level0": ["Artwork type"],
+      "medium_level1": ["Artwork type > Digital art"],
+      "medium_level2": [
+        "Artwork type > Digital art > Vector",
+        "Artwork type > Color mode > Color"
+      ]
+    },
+    "style": {
+      "style_level0": ["Representation"],
+      "style_level1": ["Representation > Cartoon"],
+      "style_level2": ["Representation > Cartoon > Shaded"]
+    }
+  }
+]
